@@ -8,9 +8,9 @@ const Statistics = ({ close, onBack }) => {
 
 
   return (
-  <ModalWrapper close={close} onBack={onBack}>
-       <h1>Statistics</h1>
-          <h2>Days Progress</h2>
+    <ModalWrapper close={close} onBack={onBack} className="statistics-modal">
+       <h1 className="statistics-heading">Statistics</h1>
+         <h2 className="statistics-subheading">Days Progress</h2>
           <ProgressBar />
           {gameOver.gameOver && <Timer />}
    </ModalWrapper>

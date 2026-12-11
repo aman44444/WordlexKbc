@@ -13,6 +13,12 @@
 }
 
 .closebtn{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 24px;
+  padding: 0 2px;
+  line-height: 24px;
   font-size: 20px;
   background-color:#121213;
   border: none;
@@ -31,7 +37,11 @@
 }
 
 .backbtn {
-  font-size: 24px;
+  display: inline-flex;
+  align-items: center;
+  height: 24px;
+  gap: 2px;
+  font-size: 12px;
   line-height: 1;
   background: transparent;
   border: none;
@@ -39,9 +49,21 @@
   position: absolute;
   left: 0.7rem;
   top: 0.7rem;
-  padding: 0.1rem 0.35rem;
   border-radius: 6px;
   cursor: pointer;
+}
+
+.backbtn span {
+  margin: 0;
+  font-size: inherit;
+  font-family: inherit;
+  font-size: 16px;
+}
+
+.backbtn svg {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
 }
 
 .backbtn:hover,
@@ -61,6 +83,40 @@
    font-size: 6px;
    border-radius: 10px;
   }
+
+.statistics-modal .statistics-heading {
+  margin: 72px 0 14px;
+  color: #fff;
+  font-size: 22px;
+  font-weight: 650;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+.statistics-modal .statistics-subheading {
+  margin: 0 0 12px;
+  color: #d0cfcc;
+  font-size: 14px;
+  font-weight: 550;
+  line-height: 1.35;
+}
+
+.App.theme-light .backbtn {
+  color: #45484c;
+}
+
+.App.theme-light .backbtn:hover,
+.App.theme-light .backbtn:focus-visible {
+  color: #805e00;
+}
+
+.App.theme-light .statistics-modal .statistics-heading {
+  color: #242629;
+}
+
+.App.theme-light .statistics-modal .statistics-subheading {
+  color: #575b60;
+}
 
 p {
     margin: 0 0 10px;

@@ -9,6 +9,7 @@ const ModalWrapper = ({ children, close, onBack, className = "" }) => {
           {onBack && (
             <button className="backbtn" onClick={onBack} aria-label="Back to settings">
               <FiChevronLeft aria-hidden="true" />
+              <span>Settings</span>
             </button>
           )}
           <button className="closebtn" onClick={() => close(false)} aria-label="Close modal">
