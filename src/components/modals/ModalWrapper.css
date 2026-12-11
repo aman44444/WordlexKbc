@@ -24,7 +24,7 @@
   border: none;
   color: white;
   position: absolute; 
-  right:0.7rem; 
+  right:0.9rem; 
   top: 0.7rem; 
   border-radius: 10px;
   cursor: pointer;
@@ -40,8 +40,7 @@
   display: inline-flex;
   align-items: center;
   height: 24px;
-  gap: 2px;
-  font-size: 12px;
+  font-size: 20px;
   line-height: 1;
   background: transparent;
   border: none;
@@ -61,8 +60,8 @@
 }
 
 .backbtn svg {
-  width: 16px;
-  height: 16px;
+  width: 20px;
+  height: 20px;
   flex: 0 0 16px;
 }
 
