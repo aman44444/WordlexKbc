@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { FiInfo } from "react-icons/fi";
+import { FiInfo, FiMoon, FiSun } from "react-icons/fi";
 import ModalWrapper from "../modals/ModalWrapper";
 import Stats from "../modals/Statistics/Stats";
 import Statistics from "../modals/Statistics/Statistics";
@@ -11,7 +11,7 @@ import "./SettingsModal.css";
 
 const SettingsModal = ({ close }) => {
   const { currentUser, logout } = useAuth();
-  const { soundEnabled, setSoundEnabled } = useUI();
+  const { soundEnabled, setSoundEnabled, theme, setTheme } = useUI();
   const [view, setView] = useState("settings");
 
   if (view === "auth") {
@@ -64,6 +64,30 @@ const SettingsModal = ({ close }) => {
                 <FiInfo />
               </button>
             </Tooltip>
+          </div>
+        </section>
+
+        <section className="settings-option theme-option" aria-label="Theme">
+          <p className="settings-option-title audio-label">Theme</p>
+          <div className="theme-controls" role="group" aria-label="Choose theme">
+            <button
+              type="button"
+              className={`theme-button ${theme === "light" ? "selected" : ""}`}
+              aria-label="Light theme"
+              aria-pressed={theme === "light"}
+              onClick={() => setTheme("light")}
+            >
+              <FiSun aria-hidden="true" />
+            </button>
+            <button
+              type="button"
+              className={`theme-button ${theme === "dark" ? "selected" : ""}`}
+              aria-label="Dark theme"
+              aria-pressed={theme === "dark"}
+              onClick={() => setTheme("dark")}
+            >
+              <FiMoon aria-hidden="true" />
+            </button>
           </div>
         </section>
       </div>

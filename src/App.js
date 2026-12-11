@@ -12,12 +12,12 @@ import useGameActions from "./hooks/useGameActions";
 import { AuthProvider } from "./Context/AuthContext";
 
 function GameShell() {
-  const { alert, prize, setPrize } = useUI();
+  const { alert, prize, setPrize, theme } = useUI();
   const onEnter = useGameActions();
   const { gameOver } = useGame();
 
   return (
-    <>
+    <div className={`App theme-${theme}`}>
       {alert && <div className="alert">{alert}</div>}
       <Navbar />
       <div className="game">
@@ -25,22 +25,20 @@ function GameShell() {
         {gameOver.gameOver ? <GameOver /> : <Keyboard onEnter={onEnter} />}
         {prize && <Prize close={setPrize} />}
       </div>
-    </>
+    </div>
   );
 }
 
 export default function App() {
   return (
-    <div className="App">
-      <AuthProvider>
-        <GameProvider>
-          <ProgressProvider>
-            <UIProvider>
-              <GameShell />
-            </UIProvider>
-          </ProgressProvider>
-        </GameProvider>
-      </AuthProvider>
-    </div>
+    <AuthProvider>
+      <GameProvider>
+        <ProgressProvider>
+          <UIProvider>
+            <GameShell />
+          </UIProvider>
+        </ProgressProvider>
+      </GameProvider>
+    </AuthProvider>
   );
 }

@@ -161,6 +161,49 @@
   gap: 8px;
 }
 
+.theme-option {
+  justify-content: space-between;
+  gap: 8px;
+  padding: 4px 10px 4px 16px;
+}
+
+.theme-controls {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.theme-button {
+  display: grid;
+  width: 30px;
+  height: 30px;
+  place-items: center;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: transparent;
+  color: #99989c;
+  cursor: pointer;
+  transition: color 160ms ease, background-color 160ms ease, border-color 160ms ease;
+}
+
+.theme-button svg {
+  width: 17px;
+  height: 17px;
+}
+
+.theme-button:hover,
+.theme-button:focus-visible {
+  outline: none;
+  color: #e4c36e;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.theme-button.selected {
+  border-color: rgba(215, 168, 62, 0.28);
+  background: rgba(215, 168, 62, 0.13);
+  color: #e3bd57;
+}
+
 .switch {
   position: relative;
   display: inline-flex;
@@ -244,10 +287,10 @@
   width: 100%;
   min-height: 42px;
   margin-top: 20px;
-  border: 1px solid rgba(225, 91, 91, 0.24);
+  border: 1px solid rgba(255, 77, 77, 0.45);
   border-radius: 10px;
-  background: rgba(204, 0, 0, 0.1);
-  color: #ef8989;
+  background: #c62828;
+  color: #fff;
   font: inherit;
   font-size: 13px;
   font-weight: 600;
@@ -257,7 +300,63 @@
 .settings-modal .logoutButton:hover,
 .settings-modal .logoutButton:focus-visible {
   outline: none;
-  border-color: rgba(225, 91, 91, 0.5);
-  background: rgba(204, 0, 0, 0.18);
+  border-color: #ff7777;
+  background: #a91f1f;
+}
+
+.App.theme-light .settings-modal {
+  background: #fff;
+  color: #252525;
+  box-shadow: 0 24px 80px rgba(30, 35, 45, 0.22);
+}
+
+.App.theme-light .settings-modal .settings-header h1,
+.App.theme-light .settings-modal .settings-option-title {
+  color: #242424;
+}
+
+.App.theme-light .settings-eyebrow {
+  color: #9a7413;
+}
+
+.App.theme-light .settings-description,
+.App.theme-light .settings-option-description {
+  color: #676767;
+}
+
+.App.theme-light .settings-option {
+  border-color: #e4e4e7;
+  background: #f7f7f8;
+}
+
+.App.theme-light .stats-trigger:hover,
+.App.theme-light .stats-trigger:focus-visible {
+  background: #eeeeef;
+}
+
+.App.theme-light .theme-button {
+  color: #686868;
+}
+
+.App.theme-light .theme-button:hover,
+.App.theme-light .theme-button:focus-visible {
+  background: #ececec;
+  color: #805e00;
+}
+
+.App.theme-light .theme-button.selected {
+  border-color: #ead79d;
+  background: #fff3cc;
+  color: #805e00;
+}
+
+.App.theme-light .info-btn {
+  color: #686868;
+}
+
+.App.theme-light .info-btn:hover,
+.App.theme-light .info-btn:focus-visible {
+  background: #ececec;
+  color: #805e00;
 }
 

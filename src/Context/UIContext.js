@@ -20,6 +20,9 @@ export const UIProvider = ({ children }) => {
   const [soundEnabled, setSoundEnabled] = useState(() => {
     return localStorage.getItem("soundEnabled") !== "false";
   });
+  const [theme, setTheme] = useState(() => (
+    localStorage.getItem("appTheme") === "light" ? "light" : "dark"
+  ));
 
   const audioRef = useRef(null);
 
@@ -43,6 +46,10 @@ export const UIProvider = ({ children }) => {
     }
   }, [soundEnabled]);
 
+  useEffect(() => {
+    localStorage.setItem("appTheme", theme);
+  }, [theme]);
+
   const playWinSound = useCallback(() => {
     if (!soundEnabled || !audioRef.current) return;
 
@@ -61,9 +68,11 @@ export const UIProvider = ({ children }) => {
       setPrize,
       soundEnabled,
       setSoundEnabled,
+      theme,
+      setTheme,
       playWinSound,
     }),
-    [alert, prize, soundEnabled, playWinSound]
+    [alert, prize, soundEnabled, theme, playWinSound]
   );
 
   return (

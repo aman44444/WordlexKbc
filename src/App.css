@@ -4,6 +4,8 @@
   width: 100vw;
   height: 100vh;
   color: white;
+  overflow: hidden;
+  transition: background-color 180ms ease, color 180ms ease;
 }
 
 body {
@@ -45,6 +47,120 @@ body {
   opacity: 0;
   animation: fadeInOut 1.3s ease forwards;
   z-index: 300;
+}
+
+.App.theme-light {
+  background-color: #f4f5f7;
+  color: #25272a;
+}
+
+.App.theme-light nav {
+  border-bottom-color: #d3d5d8;
+}
+
+.App.theme-light nav h1,
+.App.theme-light nav .icons svg,
+.App.theme-light .nav-buttons > button,
+.App.theme-light .nav-buttons > button svg {
+  color: #282a2d;
+}
+
+.App.theme-light #kbc {
+  color: #9a7413;
+}
+
+.App.theme-light #kbcwin {
+  color: #397a3a;
+}
+
+.App.theme-light .letter:not(.correct):not(.almost):not(.error) {
+  border-color: #b7bbc1;
+  color: #25272a;
+}
+
+.App.theme-light .letter.error,
+.App.theme-light #error {
+  background-color: #777b82;
+  color: #fff;
+}
+
+.App.theme-light .key:not(.correct):not(.almost):not(.error):not(.disabled) {
+  background-color: #d6d9de;
+  color: #25272a;
+}
+
+.App.theme-light .key.disabled,
+.App.theme-light .key.error {
+  background-color: #9da1a7;
+  color: #fff;
+}
+
+.App.theme-light .key.correct,
+.App.theme-light .letter.correct {
+  background-color: #528d4e;
+  color: #fff;
+}
+
+.App.theme-light .key.almost,
+.App.theme-light .letter.almost {
+  background-color: #b49f39;
+  color: #fff;
+}
+
+.App.theme-light .modal {
+  background-color: #fff;
+  color: #242629;
+  box-shadow: 0 20px 70px rgba(25, 30, 40, 0.22);
+}
+
+.App.theme-light .closebtn {
+  background-color: transparent;
+  color: #45484c;
+}
+
+.App.theme-light .closebtn:hover,
+.App.theme-light .closebtn:focus-visible,
+.App.theme-light .backbtn {
+  color: #805e00;
+}
+
+.App.theme-light .auth-form {
+  border-color: #e1e3e6;
+}
+
+.App.theme-light .auth-form input {
+  border-color: #d6d8dc;
+  background-color: #f5f6f7;
+  color: #25272a;
+}
+
+.App.theme-light .auth-form input::placeholder {
+  color: #777b82;
+}
+
+.App.theme-light .tooltip {
+  background: #303238;
+  color: #fff;
+}
+
+.App.theme-light .progress-node {
+  border-color: #8d9299;
+  background-color: #fff;
+}
+
+.App.theme-light .progress-node.completed {
+  border-color: #528d4e;
+  background-color: #528d4e;
+}
+
+.App.theme-light .progress-gift {
+  color: #777;
+}
+
+.App.theme-light .alert {
+  background: #fff;
+  color: #242629;
+  border-color: rgba(154, 116, 19, 0.45);
 }
 
 /* animation */
