@@ -1,37 +1,49 @@
-/* Key.css */
-
 .key {
-    width: 45px;
-    height: 60px;
-    margin: 3px;
-    border-radius: 4px;
-    display: grid;
-    place-items: center;
-    font-size: 13px;
-    background-color: grey;
-    color: white;
-    font-family: Arial, Helvetica, sans-serif;
-    cursor: pointer;
-    border: none;
+  width: calc((100% - 9 * var(--gap)) / 10);
+  height: 60px;
+  flex: none;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  border: none;
+  border-radius: 4px;
+  display: grid;
+  place-items: center;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  color: white;
+  background-color: grey;
+  cursor: pointer;
+}
+
+/* ENTER and DELETE: 1.5 keys wide */
+.key.big {
+  width: calc((100% - 9 * var(--gap)) * 0.15 + var(--gap) / 2);
+}
+
+.key.disabled {
+  background-color: #3a393c;
+}
+
+.key.correct {
+  background-color: #528d4e;
+}
+
+.key.almost {
+  background-color: #b49f39;
+}
+
+.key.error {
+  background-color: #3a393c;
+}
+
+@media (max-width: 430px) {
+  .key {
+    height: 50px;
+    font-size: 12px;
   }
-  
+
   .key.big {
-    width: 60px;
+    font-size: 10px;
   }
-  
-  .key.disabled {
-    background-color: #3a393c;
-  }
-  
-  .key.correct {
-    background-color: #528d4e;
-  }
-  
-  .key.almost {
-    background-color: #b49f39;
-  }
-  
-  .key.error {
-    background-color: #3a393c;
-  }
-  
+}
