@@ -145,3 +145,18 @@ strong {
    padding: 0.4rem;
    border-radius: 0.5rem;
 } 
+
+.overlay {
+  z-index: 200;
+}
+
+:where(.modal) p {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 2em;
+  margin: 5px;
+}
+
+:where(.modal) h1 {
+  margin: 0;
+  font-family: Helvetica, Arial, sans-serif;
+}
