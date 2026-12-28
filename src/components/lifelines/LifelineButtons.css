@@ -1,7 +1,7 @@
 .lifediv {
   position: absolute;
   top: 10em;
-  left: 50%;                     /* centered under the middle button */
+  left: 50%;                     
   transform: translateX(-50%);
   width: max-content;
 }
@@ -17,6 +17,7 @@
   background-color: #b49f39;
   margin: 1em;
   border: none;
+  color:black;
 }
 
 .lifeline {

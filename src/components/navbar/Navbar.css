@@ -29,7 +29,6 @@ nav p {
   gap: 15px;
 }
 
-/* wide screens: move buttons away from heading */
 @media (min-width: 900px) {
   .nav-buttons {
     left: min(calc(50% + 405px), calc(100% - 165px));
@@ -79,22 +78,27 @@ span {
     gap: 0;
   }
 
-  /* skips lifeline buttons so they keep their colors */
   .nav-buttons button:not(.lifeline):not(.lifelineWin) {
     padding: 0;
     margin: 0;
     min-width: 0;
-    width: 27px;       /* lower = buttons closer together */
+    width: 27px;      
     display: flex;
     justify-content: center;
     background: none;
     border: none;
   }
 
-  nav .animate__bounceIn > span {
-    margin: 0 4px;
-    font-size: 1em;
-  }
+.animate__bounceIn {
+  display: flex;
+  align-items: center;     
+}
+
+nav .animate__bounceIn > span {
+  line-height: 1;
+  position: relative;
+  top: 0;                  
+}
 
   .icons svg {
     width: 17px;
