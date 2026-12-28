@@ -3,7 +3,7 @@ import "../Instructions/Instructions.css"
 
 const Instructions = ({close}) => {
   return (
-   <ModalWrapper close={close}>
+   <ModalWrapper close={close} className="rules-modal">
         <h1 className="instructions-heading">HOW TO PLAY</h1>
           <section className="instructions-details">
             <div>

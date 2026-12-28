@@ -21,3 +21,17 @@
     font-size: x-small;
   }
 }
+
+@media (max-width: 430px) {
+  .modal.rules-modal {
+    height: auto;
+    max-height: 85vh;
+    max-height: 85dvh;
+    overflow-y: auto;
+    box-sizing: border-box;
+  }
+
+  .rules-modal .instructions-details {
+    padding-bottom: 24px;   
+  }
+}

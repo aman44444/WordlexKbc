@@ -360,3 +360,16 @@
   color: #805e00;
 }
 
+
+.settings-modal .stats-trigger {
+  padding-right: 16px;
+}
+
+
+.settings-modal .theme-controls {
+  gap: 15px;
+}
+
+.settings-modal .theme-button {
+  width: 28px;   
+}
