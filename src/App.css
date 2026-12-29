@@ -1,3 +1,15 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #121212;
+}
+
+html:has(.App.theme-light),
+body:has(.App.theme-light) {
+  background-color: #f4f5f7;
+}
+
 .App {
   text-align: center;
   background-color: #121212;
@@ -8,29 +20,13 @@
   transition: background-color 180ms ease, color 180ms ease;
 }
 
-body {
-  padding: 0%;
-  margin: 0;
-}
-
-html,
-body {
-  background-color: #121212;
-}
-
-/* match the light theme */
-html:has(.App.theme-light),
-body:has(.App.theme-light) {
-  background-color: #f4f5f7;
-}
-
 .game {
   width: 100%;
   height: calc(100vh - 170px);
   display: flex;
+  flex-direction: column;
   align-items: center;
   padding-top: 50px;
-  flex-direction: column;
 }
 
 .alert {
@@ -38,18 +34,14 @@ body:has(.App.theme-light) {
   top: 50px;
   left: 50%;
   transform: translateX(-50%);
-  
   padding: 10px 25px;
   background: #272727;
   color: white;
-
-  border-radius: 999px; 
+  border-radius: 999px;
   font-size: 14px;
   font-weight: 500;
-
   box-shadow: 0 0 15px rgba(255, 215, 0, 0.15);
   border: 1px solid rgba(255, 215, 0, 0.4);
-
   opacity: 0;
   animation: fadeInOut 1.3s ease forwards;
   z-index: 300;
@@ -169,16 +161,60 @@ body:has(.App.theme-light) {
   border-color: rgba(154, 116, 19, 0.45);
 }
 
-/* animation */
 @keyframes fadeInOut {
   0% { opacity: 0; transform: translateX(-50%) translateY(-10px); }
-  15% { opacity: 1; transform: translateX(-50%) translateY(0px); }
+  15% { opacity: 1; transform: translateX(-50%) translateY(0); }
   85% { opacity: 1; }
   100% { opacity: 0; transform: translateX(-50%) translateY(-10px); }
 }
 
-@media (max-width: 430px) {
+@media (max-width: 500px) {
   .game {
-    padding-top: 70px;     /* gap between navbar and board */
+    padding-top: 70px;
+  }
+}
+
+@media (max-width: 500px) and (min-height: 700px) {
+  .App .game {
+    height: calc(100vh - 61px);
+    height: calc(100dvh - 61px);
+    padding: 0;
+    box-sizing: border-box;
+    justify-content: space-evenly;
+  }
+
+  .App .game .board {
+    width: clamp(200px, 29dvh, 270px);
+    margin: 0;
+  }
+
+  .App .key {
+    height: clamp(52px, 7.5dvh, 64px);
+  }
+}
+
+@media (min-width: 600px) and (max-width: 1366px) and (orientation: portrait) {
+  .App .game {
+    height: calc(100vh - 61px);
+    height: calc(100dvh - 61px);
+    padding: 0;
+    box-sizing: border-box;
+    justify-content: space-evenly;
+  }
+
+  .App .game .board {
+    width: clamp(320px, 34dvh, 460px);
+    margin: 0;
+  }
+
+  .App .keyboard {
+    max-width: min(700px, 100%);
+    margin: 0 auto;
+    padding-bottom: 0;
+  }
+
+  .App .key {
+    height: clamp(64px, 6.5dvh, 80px);
+    font-size: 18px;
   }
 }
