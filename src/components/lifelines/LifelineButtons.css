@@ -1,7 +1,7 @@
 .lifediv {
   position: absolute;
   top: 10em;
-  left: 50%;                     
+  left: 50%;
   transform: translateX(-50%);
   width: max-content;
 }
@@ -15,9 +15,9 @@
   height: 5em;
   border-radius: 50%;
   background-color: #b49f39;
+  color: black;
   margin: 1em;
   border: none;
-  color:black;
 }
 
 .lifeline {
@@ -26,7 +26,6 @@
 
 .lifeline:disabled {
   background-color: #3a393c;
-  color: black;
   cursor: not-allowed;
   opacity: 0.7;
 }
@@ -35,15 +34,10 @@
   pointer-events: none;
 }
 
-@media (max-width: 430px) {
-  .lifediv {
-    top: 9em;
-  }
-
+@media (max-width: 500px) {
   .lifeline,
   .lifelineWin {
     width: 3em;
     height: 3em;
   }
 }
-
